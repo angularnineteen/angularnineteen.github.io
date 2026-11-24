@@ -3707,9 +3707,9 @@ callsites@^3.0.0:
   integrity sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==
 
 caniuse-lite@^1.0.30001726, caniuse-lite@^1.0.30001754, caniuse-lite@^1.0.30001759, caniuse-lite@^1.0.30001810:
-  version "1.0.30001827"
-  resolved "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001827.tgz"
-  integrity sha512-YWEDr46gSO81M8w6uPbaIy4++IXsirx2asUqvllNiD4BPf75ibxclUjWEqp8ObCenRv+UM2n5Y8xuRPT8V8FrQ==
+  version "1.0.30001828"
+  resolved "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001828.tgz"
+  integrity sha512-7MWeT+3DlrpuDybTWHl4Zb1Z80Z1fLLnOXuBjDXebzDVcqnEWUlV8JcbASg8B8BhcW8QT2UiR1KAtzYFIZHZYA==
 
 chalk@^6.0.1:
   version "6.0.1"
